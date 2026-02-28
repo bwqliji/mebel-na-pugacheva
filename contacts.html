@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Контакты — Мебель на Пугачева</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Хедер -->
+    <header class="header">
+        <div class="header-bg"></div>
+        <div class="container header-container">
+            <a href="index.html" class="logo">Мебель<span>на Пугачева</span></a>
+            
+            <div class="search-wrapper">
+                <input type="text" class="search-input" id="searchInput" placeholder="Поиск мебели...">
+                <button class="search-btn" id="searchBtn">🔍</button>
+            </div>
+            
+            <nav class="nav">
+                <ul class="nav-list">
+                    <li><a href="index.html" class="nav-link">Главная</a></li>
+                    <li><a href="catalog.html" class="nav-link">Каталог</a></li>
+                    <li><a href="promotions.html" class="nav-link">Акции</a></li>
+                    <li><a href="blog.html" class="nav-link">Блог</a></li>
+                    <li><a href="faq.html" class="nav-link">Вопросы</a></li>
+                    <li><a href="contacts.html" class="nav-link">Контакты</a></li>
+                </ul>
+            </nav>
+            <div class="header-actions">
+                <a href="tel:+79373530060" class="phone">+7 (937) 353-00-60</a>
+            </div>
+            <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Меню">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Мобильное меню -->
+    <div class="mobile-menu" id="mobileMenu">
+        <ul class="mobile-nav-list">
+            <li><a href="index.html" class="mobile-nav-link">Главная</a></li>
+            <li><a href="catalog.html" class="mobile-nav-link">Каталог</a></li>
+            <li><a href="promotions.html" class="mobile-nav-link">Акции</a></li>
+            <li><a href="blog.html" class="mobile-nav-link">Блог</a></li>
+            <li><a href="faq.html" class="mobile-nav-link">Вопросы</a></li>
+            <li><a href="contacts.html" class="mobile-nav-link">Контакты</a></li>
+        </ul>
+        <div class="mobile-phone">
+            <a href="tel:+79373530060">+7 (937) 353-00-60</a>
+        </div>
+    </div>
+
+    <main>
+        <div class="container">
+            <div class="page-title">Контакты</div>
+            <p class="page-subtitle">Мы всегда рады видеть вас в нашем магазине и ответить на любые вопросы</p>
+
+            <!-- Хлебные крошки -->
+            <div style="margin-bottom: 30px; font-size: 14px; color: #8a8a8a;">
+                <a href="index.html" style="color: #8a8a8a; text-decoration: none;">Главная</a> / 
+                <span style="color: var(--accent);">Контакты</span>
+            </div>
+            
+            <div class="contacts-page">
+                <div class="contacts-grid">
+                    <div class="contacts-info">
+                        <h2>Как нас найти</h2>
+                        
+                        <div class="contact-item">
+                            <h3>📍 Адрес</h3>
+                            <p>Республика Башкортостан, Уфа, улица Пугачёва, 300/1</p>
+                            <p class="contact-note">Вход с торца здания, бесплатная парковка</p>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <h3>🕒 Режим работы</h3>
+                            <p>Пн-Сб: 10:00 — 20:00</p>
+                            <p>Вс: 10:00 — 18:00</p>
+                            <p class="contact-note">Без перерывов и выходных</p>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <h3>📞 Телефоны</h3>
+                            <p><a href="tel:+79373530060">+7 (937) 353-00-60</a> (WhatsApp, Viber)</p>
+                            <p><a href="tel:+73472953790">+7 (347) 295-37-90</a> (городской)</p>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <h3>✉️ Email</h3>
+                            <p><a href="mailto:mebel-pugacheva@mail.ru">mebel-pugacheva@mail.ru</a></p>
+                            <p class="contact-note">Отвечаем в течение 2 часов</p>
+                        </div>
+
+                        <div class="contact-item">
+                            <h3>🌐 Социальные сети</h3>
+                            <div style="display: flex; gap: 15px; margin-top: 10px;">
+                                <a href="#" style="text-decoration: none; color: #1e1e1e; font-size: 24px;">📱</a>
+                                <a href="#" style="text-decoration: none; color: #1e1e1e; font-size: 24px;">📘</a>
+                                <a href="#" style="text-decoration: none; color: #1e1e1e; font-size: 24px;">📷</a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="contacts-map">
+                        <h2>Схема проезда</h2>
+                        <div class="map-container">
+                            <div class="map-placeholder">
+                                <img src="https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1?ixlib=rb-4.0.3&auto=format&fit=crop&w=1400&q=80" alt="Карта проезда">
+                                <div class="map-marker">📍 Пугачёва, 300/1</div>
+                            </div>
+                            <div class="map-instructions">
+                                <h3>Важно! Как проехать:</h3>
+                                <p>Со стороны ул. Пугачёва нужно проехать примерно 200 метров от остановки, будет резкий поворот направо во дворы. Ориентир — большая вывеска «Мебель» и указатель. Для навигатора: ул. Пугачёва, 300/1. Вход с торца здания, есть бесплатная парковка.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Форма обратной связи -->
+                <div style="margin-top: 60px; background: linear-gradient(135deg, #fff 0%, #f9f9f9 100%); border-radius: 50px; padding: 60px;">
+                    <div style="max-width: 600px; margin: 0 auto; text-align: center;">
+                        <h2 style="font-size: 36px; font-weight: 300; margin-bottom: 20px;">Напишите нам</h2>
+                        <p style="font-size: 18px; color: var(--text-muted); margin-bottom: 30px;">Заполните форму, и мы свяжемся с вами в ближайшее время</p>
+                        <form class="callback-form" id="callbackForm">
+                            <input type="text" placeholder="Ваше имя" class="callback-input" required>
+                            <input type="tel" placeholder="Телефон" class="callback-input" required>
+                            <textarea placeholder="Ваш вопрос или сообщение" class="callback-input" rows="4" style="border-radius: 20px; resize: vertical;"></textarea>
+                            <button type="submit" class="btn btn-primary">Отправить</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Футер с 2026 годом и правильными категориями -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-main">
+                <div class="footer-brand">
+                    <div class="footer-logo">Мебель<span>на Пугачева</span></div>
+                    <p>Мебель в Уфе с 2010 года</p>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-col">
+                        <h4>Каталог</h4>
+                        <ul>
+                            <li><a href="catalog.html?category=chairs">СТУЛЬЯ</a></li>
+                            <li><a href="catalog.html?category=tables">СТОЛЫ</a></li>
+                            <li><a href="catalog.html?category=bedroom">СПАЛЬНЫЕ ГАРНИТУРЫ</a></li>
+                            <li><a href="catalog.html?category=coffee-tables">Журнальные (кофейные) столики</a></li>
+                            <li><a href="catalog.html?category=livingroom">ГОСТИНЫЕ</a></li>
+                            <li><a href="catalog.html?category=banquettes">БАНКЕТКИ</a></li>
+                            <li><a href="catalog.html?category=poufs">Банкетки (пуфы)</a></li>
+                            <li><a href="catalog.html?category=kitchen">КУХНИ</a></li>
+                            <li><a href="catalog.html?category=corner-kitchen">Кухня угловая</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-col">
+                        <h4>Информация</h4>
+                        <ul>
+                            <li><a href="promotions.html">Акции</a></li>
+                            <li><a href="blog.html">Блог</a></li>
+                            <li><a href="faq.html">Вопрос-ответ</a></li>
+                            <li><a href="contacts.html">Контакты</a></li>
+                            <li><a href="delivery.html">Доставка и оплата</a></li>
+                            <li><a href="warranty.html">Гарантия</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-col">
+                        <h4>Контакты</h4>
+                        <ul>
+                            <li><a href="tel:+79373530060">+7 (937) 353-00-60</a></li>
+                            <li><a href="tel:+73472953790">+7 (347) 295-37-90</a></li>
+                            <li>ул. Пугачёва, 300/1, Уфа</li>
+                            <li>пн-сб 10:00–20:00</li>
+                            <li>вс 10:00–18:00</li>
+                            <li><a href="mailto:mebel-pugacheva@mail.ru">mebel-pugacheva@mail.ru</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2010-2026 Мебель на Пугачева. Все права защищены.</p>
+                <p>Создано с ❤️ для наших клиентов</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

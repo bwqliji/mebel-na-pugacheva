@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Акции и спецпредложения — Мебель на Пугачева</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Хедер -->
+    <header class="header">
+        <div class="header-bg"></div>
+        <div class="container header-container">
+            <a href="index.html" class="logo">Мебель<span>на Пугачева</span></a>
+            
+            <div class="search-wrapper">
+                <input type="text" class="search-input" id="searchInput" placeholder="Поиск мебели...">
+                <button class="search-btn" id="searchBtn">🔍</button>
+            </div>
+            
+            <nav class="nav">
+                <ul class="nav-list">
+                    <li><a href="index.html" class="nav-link">Главная</a></li>
+                    <li><a href="catalog.html" class="nav-link">Каталог</a></li>
+                    <li><a href="promotions.html" class="nav-link">Акции</a></li>
+                    <li><a href="blog.html" class="nav-link">Блог</a></li>
+                    <li><a href="faq.html" class="nav-link">Вопросы</a></li>
+                    <li><a href="contacts.html" class="nav-link">Контакты</a></li>
+                </ul>
+            </nav>
+            <div class="header-actions">
+                <a href="tel:+79373530060" class="phone">+7 (937) 353-00-60</a>
+            </div>
+            <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Меню">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Мобильное меню -->
+    <div class="mobile-menu" id="mobileMenu">
+        <ul class="mobile-nav-list">
+            <li><a href="index.html" class="mobile-nav-link">Главная</a></li>
+            <li><a href="catalog.html" class="mobile-nav-link">Каталог</a></li>
+            <li><a href="promotions.html" class="mobile-nav-link">Акции</a></li>
+            <li><a href="blog.html" class="mobile-nav-link">Блог</a></li>
+            <li><a href="faq.html" class="mobile-nav-link">Вопросы</a></li>
+            <li><a href="contacts.html" class="mobile-nav-link">Контакты</a></li>
+        </ul>
+        <div class="mobile-phone">
+            <a href="tel:+79373530060">+7 (937) 353-00-60</a>
+        </div>
+    </div>
+
+    <main>
+        <div class="container">
+            <div class="page-title">Акции и спецпредложения</div>
+            <p class="page-subtitle">Только до конца месяца. Успейте купить по выгодным ценам!</p>
+
+            <!-- Хлебные крошки -->
+            <div style="margin-bottom: 30px; font-size: 14px; color: #8a8a8a;">
+                <a href="index.html" style="color: #8a8a8a; text-decoration: none;">Главная</a> / 
+                <span style="color: var(--accent);">Акции</span>
+            </div>
+
+            <div class="promotions-page">
+                <div class="promotions-grid">
+                    <!-- Главная акция -->
+                    <div class="promotion-card-large">
+                        <div class="promotion-content">
+                            <h2>Мега-распродажа спален</h2>
+                            <p>Скидки до 30% на все спальные гарнитуры. Успейте обновить спальню к весне по выгодным ценам! В акции участвуют более 50 моделей спален от ведущих производителей.</p>
+                            <div class="promotion-meta">
+                                <span class="promotion-date">до 31 марта 2026</span>
+                                <a href="catalog.html?category=bedroom" class="promotion-link">Выбрать спальню →</a>
+                            </div>
+                        </div>
+                        <div class="promotion-image">
+                            <img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" alt="Спальни" loading="lazy">
+                        </div>
+                    </div>
+
+                    <!-- Акция 1 -->
+                    <div class="promotion-card">
+                        <div class="promotion-badge">-20%</div>
+                        <div class="promotion-image">
+                            <img src="https://images.unsplash.com/photo-1505843490701-5c1cf44ca678?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Стулья" loading="lazy">
+                        </div>
+                        <div class="promotion-content">
+                            <h3>Скидка на стулья</h3>
+                            <p>Все стулья со скидкой 20%. Идеальное время обновить кухонный гарнитур или столовую зону.</p>
+                            <div class="promotion-meta">
+                                <span class="promotion-date">до 15 марта 2026</span>
+                                <a href="catalog.html?category=chairs" class="promotion-link">Подробнее →</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Акция 2 -->
+                    <div class="promotion-card">
+                        <div class="promotion-badge">Подарок</div>
+                        <div class="promotion-image">
+                            <img src="https://images.unsplash.com/photo-1556909190-eccf4a8bf97b?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Кухни" loading="lazy">
+                        </div>
+                        <div class="promotion-content">
+                            <h3>Кухня в подарок</h3>
+                            <p>При покупке спальни и гостиной — кухонный гарнитур в подарок! Экономьте до 50 000 рублей.</p>
+                            <div class="promotion-meta">
+                                <span class="promotion-date">до 31 марта 2026</span>
+                                <a href="catalog.html?category=kitchen" class="promotion-link">Подробнее →</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Акция 3 -->
+                    <div class="promotion-card">
+                        <div class="promotion-badge">-15%</div>
+                        <div class="promotion-image">
+                            <img src="https://images.unsplash.com/photo-1538688525192-98b7e5a4d7a6?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Столы" loading="lazy">
+                        </div>
+                        <div class="promotion-content">
+                            <h3>Скидка на столы</h3>
+                            <p>Скидка 15% на все обеденные и письменные столы. Обустройте рабочее место с комфортом и стилем.</p>
+                            <div class="promotion-meta">
+                                <span class="promotion-date">до 31 марта 2026</span>
+                                <a href="catalog.html?category=tables" class="promotion-link">Подробнее →</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Акция 4 -->
+                    <div class="promotion-card">
+                        <div class="promotion-badge">-10%</div>
+                        <div class="promotion-image">
+                            <img src="https://images.unsplash.com/photo-1556911220-e15b29be8c8f?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Банкетки" loading="lazy">
+                        </div>
+                        <div class="promotion-content">
+                            <h3>Скидка на банкетки и пуфы</h3>
+                            <p>Скидка 10% на все банкетки и пуфы. Сделайте вход в дом стильным и функциональным.</p>
+                            <div class="promotion-meta">
+                                <span class="promotion-date">до 15 апреля 2026</span>
+                                <a href="catalog.html?category=banquettes" class="promotion-link">Подробнее →</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Акция 5 -->
+                    <div class="promotion-card">
+                        <div class="promotion-badge">-25%</div>
+                        <div class="promotion-image">
+                            <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Гостиные" loading="lazy">
+                        </div>
+                        <div class="promotion-content">
+                            <h3>Гостиные со скидкой</h3>
+                            <p>Скидка 25% на готовые комплекты для гостиной. Стильно и выгодно. В комплект входит: стенка, журнальный столик, мягкая зона.</p>
+                            <div class="promotion-meta">
+                                <span class="promotion-date">до 31 марта 2026</span>
+                                <a href="catalog.html?category=livingroom" class="promotion-link">Подробнее →</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Акция 6 -->
+                    <div class="promotion-card">
+                        <div class="promotion-badge">-5%</div>
+                        <div class="promotion-image">
+                            <img src="https://images.unsplash.com/photo-1556909190-eccf4a8bf97b?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Кухня угловая" loading="lazy">
+                        </div>
+                        <div class="promotion-content">
+                            <h3>Скидка на угловые кухни</h3>
+                            <p>При покупке угловой кухни — скидка 5% + бесплатная доставка и сборка.</p>
+                            <div class="promotion-meta">
+                                <span class="promotion-date">до 30 апреля 2026</span>
+                                <a href="catalog.html?category=corner-kitchen" class="promotion-link">Подробнее →</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Футер с 2026 годом и правильными категориями -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-main">
+                <div class="footer-brand">
+                    <div class="footer-logo">Мебель<span>на Пугачева</span></div>
+                    <p>Мебель в Уфе с 2010 года</p>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-col">
+                        <h4>Каталог</h4>
+                        <ul>
+                            <li><a href="catalog.html?category=chairs">СТУЛЬЯ</a></li>
+                            <li><a href="catalog.html?category=tables">СТОЛЫ</a></li>
+                            <li><a href="catalog.html?category=bedroom">СПАЛЬНЫЕ ГАРНИТУРЫ</a></li>
+                            <li><a href="catalog.html?category=coffee-tables">Журнальные (кофейные) столики</a></li>
+                            <li><a href="catalog.html?category=livingroom">ГОСТИНЫЕ</a></li>
+                            <li><a href="catalog.html?category=banquettes">БАНКЕТКИ</a></li>
+                            <li><a href="catalog.html?category=poufs">Банкетки (пуфы)</a></li>
+                            <li><a href="catalog.html?category=kitchen">КУХНИ</a></li>
+                            <li><a href="catalog.html?category=corner-kitchen">Кухня угловая</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-col">
+                        <h4>Информация</h4>
+                        <ul>
+                            <li><a href="promotions.html">Акции</a></li>
+                            <li><a href="blog.html">Блог</a></li>
+                            <li><a href="faq.html">Вопрос-ответ</a></li>
+                            <li><a href="contacts.html">Контакты</a></li>
+                            <li><a href="delivery.html">Доставка и оплата</a></li>
+                            <li><a href="warranty.html">Гарантия</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-col">
+                        <h4>Контакты</h4>
+                        <ul>
+                            <li><a href="tel:+79373530060">+7 (937) 353-00-60</a></li>
+                            <li><a href="tel:+73472953790">+7 (347) 295-37-90</a></li>
+                            <li>ул. Пугачёва, 300/1, Уфа</li>
+                            <li>пн-сб 10:00–20:00</li>
+                            <li>вс 10:00–18:00</li>
+                            <li><a href="mailto:mebel-pugacheva@mail.ru">mebel-pugacheva@mail.ru</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2010-2026 Мебель на Пугачева. Все права защищены.</p>
+                <p>Создано с ❤️ для наших клиентов</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

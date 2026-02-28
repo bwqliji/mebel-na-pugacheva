@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Вопрос-ответ — Мебель на Пугачева</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Хедер -->
+    <header class="header">
+        <div class="header-bg"></div>
+        <div class="container header-container">
+            <a href="index.html" class="logo">Мебель<span>на Пугачева</span></a>
+            
+            <div class="search-wrapper">
+                <input type="text" class="search-input" id="searchInput" placeholder="Поиск мебели...">
+                <button class="search-btn" id="searchBtn">🔍</button>
+            </div>
+            
+            <nav class="nav">
+                <ul class="nav-list">
+                    <li><a href="index.html" class="nav-link">Главная</a></li>
+                    <li><a href="catalog.html" class="nav-link">Каталог</a></li>
+                    <li><a href="promotions.html" class="nav-link">Акции</a></li>
+                    <li><a href="blog.html" class="nav-link">Блог</a></li>
+                    <li><a href="faq.html" class="nav-link">Вопросы</a></li>
+                    <li><a href="contacts.html" class="nav-link">Контакты</a></li>
+                </ul>
+            </nav>
+            <div class="header-actions">
+                <a href="tel:+79373530060" class="phone">+7 (937) 353-00-60</a>
+            </div>
+            <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Меню">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Мобильное меню -->
+    <div class="mobile-menu" id="mobileMenu">
+        <ul class="mobile-nav-list">
+            <li><a href="index.html" class="mobile-nav-link">Главная</a></li>
+            <li><a href="catalog.html" class="mobile-nav-link">Каталог</a></li>
+            <li><a href="promotions.html" class="mobile-nav-link">Акции</a></li>
+            <li><a href="blog.html" class="mobile-nav-link">Блог</a></li>
+            <li><a href="faq.html" class="mobile-nav-link">Вопросы</a></li>
+            <li><a href="contacts.html" class="mobile-nav-link">Контакты</a></li>
+        </ul>
+        <div class="mobile-phone">
+            <a href="tel:+79373530060">+7 (937) 353-00-60</a>
+        </div>
+    </div>
+
+    <main>
+        <div class="container">
+            <div class="page-title">Часто задаваемые вопросы</div>
+            <p class="page-subtitle">Здесь вы найдете ответы на самые популярные вопросы о нашей мебели и услугах</p>
+
+            <!-- Хлебные крошки -->
+            <div style="margin-bottom: 30px; font-size: 14px; color: #8a8a8a;">
+                <a href="index.html" style="color: #8a8a8a; text-decoration: none;">Главная</a> / 
+                <span style="color: var(--accent);">Вопрос-ответ</span>
+            </div>
+            
+            <div class="faq-page">
+                <div class="faq-categories">
+                    <button class="faq-category-btn active" data-category="all">Все вопросы</button>
+                    <button class="faq-category-btn" data-category="delivery">Доставка</button>
+                    <button class="faq-category-btn" data-category="payment">Оплата</button>
+                    <button class="faq-category-btn" data-category="assembly">Сборка</button>
+                    <button class="faq-category-btn" data-category="warranty">Гарантия</button>
+                </div>
+
+                <div class="faq-list">
+                    <div class="faq-page-item" data-category="delivery">
+                        <div class="faq-page-question">
+                            <span>Как долго ждать доставку?</span>
+                            <span class="faq-page-icon">+</span>
+                        </div>
+                        <div class="faq-page-answer">
+                            По Уфе доставляем на следующий день после заказа. В районы Башкирии — от 2 до 5 дней. Точные сроки зависят от удаленности населенного пункта. Мы свяжемся с вами после оформления заказа, чтобы согласовать удобное время доставки.
+                        </div>
+                    </div>
+                    
+                    <div class="faq-page-item" data-category="delivery">
+                        <div class="faq-page-question">
+                            <span>Сколько стоит доставка?</span>
+                            <span class="faq-page-icon">+</span>
+                        </div>
+                        <div class="faq-page-answer">
+                            По Уфе — от 500 ₽. При заказе от 50 000 ₽ доставка бесплатная. По Башкирии — от 1000 ₽ в зависимости от расстояния. Точную стоимость доставки до вашего населенного пункта можно уточнить у менеджера.
+                        </div>
+                    </div>
+                    
+                    <div class="faq-page-item" data-category="payment">
+                        <div class="faq-page-question">
+                            <span>Какие способы оплаты?</span>
+                            <span class="faq-page-icon">+</span>
+                        </div>
+                        <div class="faq-page-answer">
+                            Вы можете оплатить заказ наличными курьеру при получении, банковской картой (Visa, MasterCard, МИР) через терминал или онлайн на сайте, а также безналичным расчетом для юридических лиц.
+                        </div>
+                    </div>
+                    
+                    <div class="faq-page-item" data-category="payment">
+                        <div class="faq-page-question">
+                            <span>Можно ли оплатить картой?</span>
+                            <span class="faq-page-icon">+</span>
+                        </div>
+                        <div class="faq-page-answer">
+                            Да, конечно. У наших курьеров есть переносные терминалы для оплаты картами. Также вы можете оплатить заказ онлайн на сайте при оформлении заказа.
+                        </div>
+                    </div>
+                    
+                    <div class="faq-page-item" data-category="assembly">
+                        <div class="faq-page-question">
+                            <span>Есть ли сборка?</span>
+                            <span class="faq-page-icon">+</span>
+                        </div>
+                        <div class="faq-page-answer">
+                            Да, мы предлагаем услуги профессиональной сборки. Сборка выполняется в день доставки или на следующий день. Стоимость сборки зависит от сложности мебели и начинается от 1500 ₽. Наши сборщики имеют большой опыт и работают аккуратно.
+                        </div>
+                    </div>
+                    
+                    <div class="faq-page-item" data-category="assembly">
+                        <div class="faq-page-question">
+                            <span>Можно ли отказаться от сборки?</span>
+                            <span class="faq-page-icon">+</span>
+                        </div>
+                        <div class="faq-page-answer">
+                            Конечно, вы можете собрать мебель самостоятельно. В комплекте идет подробная инструкция по сборке и все необходимые крепежные элементы. Но мы рекомендуем доверить сборку профессионалам, чтобы избежать возможных проблем и сохранить гарантию.
+                        </div>
+                    </div>
+                    
+                    <div class="faq-page-item" data-category="warranty">
+                        <div class="faq-page-question">
+                            <span>Какой срок гарантии?</span>
+                            <span class="faq-page-icon">+</span>
+                        </div>
+                        <div class="faq-page-answer">
+                            На всю мебель предоставляется гарантия 18 месяцев. В случае обнаружения производственного брака мы производим замену или возврат товара. Гарантия не распространяется на механические повреждения, возникшие после покупки.
+                        </div>
+                    </div>
+                    
+                    <div class="faq-page-item" data-category="warranty">
+                        <div class="faq-page-question">
+                            <span>Можно ли вернуть товар?</span>
+                            <span class="faq-page-icon">+</span>
+                        </div>
+                        <div class="faq-page-answer">
+                            Да, в течение 14 дней с момента покупки, если сохранены упаковка, товарный вид и потребительские свойства. Для возврата необходимо иметь чек или другой подтверждающий покупку документ. Обратите внимание, что мебель, изготовленная по индивидуальному заказу, возврату не подлежит.
+                        </div>
+                    </div>
+                    
+                    <div class="faq-page-item" data-category="delivery">
+                        <div class="faq-page-question">
+                            <span>Доставляете в другие города?</span>
+                            <span class="faq-page-icon">+</span>
+                        </div>
+                        <div class="faq-page-answer">
+                            Да, мы отправляем мебель транспортными компаниями в любой город Российской Федерации. Стоимость и сроки доставки рассчитываются индивидуально в зависимости от габаритов товара и удаленности региона. Мы помогаем с выбором надежной транспортной компании.
+                        </div>
+                    </div>
+                    
+                    <div class="faq-page-item" data-category="delivery">
+                        <div class="faq-page-question">
+                            <span>Подъем на этаж входит в стоимость?</span>
+                            <span class="faq-page-icon">+</span>
+                        </div>
+                        <div class="faq-page-answer">
+                            Подъем на этаж оплачивается отдельно, если в доме нет грузового лифта. Стоимость подъема — от 100 ₽ за этаж. Подъем крупногабаритной мебели (диваны, шкафы) может рассчитываться индивидуально. Наши курьеры предварительно согласуют все детали.
+                        </div>
+                    </div>
+                    
+                    <div class="faq-page-item" data-category="assembly">
+                        <div class="faq-page-question">
+                            <span>Что делать, если деталь повреждена или не подходит?</span>
+                            <span class="faq-page-icon">+</span>
+                        </div>
+                        <div class="faq-page-answer">
+                            Если вы обнаружили брак или несоответствие, пожалуйста, свяжитесь с нами по телефону или напишите на почту. Мы оперативно решим проблему: заменим деталь или предложим альтернативные варианты. Не пытайтесь самостоятельно исправить повреждение, это может лишить вас гарантии.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-not-found" id="faqNotFound" style="display: none;">
+                    <p>Вопросов в этой категории пока нет</p>
+                </div>
+
+                <!-- Блок "Не нашли ответ" -->
+                <div style="margin-top: 60px; background: linear-gradient(135deg, #fff 0%, #f9f9f9 100%); border-radius: 40px; padding: 60px; text-align: center;">
+                    <h3 style="font-size: 32px; font-weight: 300; margin-bottom: 20px;">Не нашли ответ на свой вопрос?</h3>
+                    <p style="font-size: 18px; color: var(--text-muted); margin-bottom: 30px;">Напишите нам, и мы с радостью поможем</p>
+                    <div style="display: flex; gap: 16px; justify-content: center;">
+                        <a href="tel:+79373530060" class="btn btn-primary">Позвонить</a>
+                        <a href="contacts.html" class="btn btn-outline">Написать</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Футер с 2026 годом и правильными категориями -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-main">
+                <div class="footer-brand">
+                    <div class="footer-logo">Мебель<span>на Пугачева</span></div>
+                    <p>Мебель в Уфе с 2010 года</p>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-col">
+                        <h4>Каталог</h4>
+                        <ul>
+                            <li><a href="catalog.html?category=chairs">СТУЛЬЯ</a></li>
+                            <li><a href="catalog.html?category=tables">СТОЛЫ</a></li>
+                            <li><a href="catalog.html?category=bedroom">СПАЛЬНЫЕ ГАРНИТУРЫ</a></li>
+                            <li><a href="catalog.html?category=coffee-tables">Журнальные (кофейные) столики</a></li>
+                            <li><a href="catalog.html?category=livingroom">ГОСТИНЫЕ</a></li>
+                            <li><a href="catalog.html?category=banquettes">БАНКЕТКИ</a></li>
+                            <li><a href="catalog.html?category=poufs">Банкетки (пуфы)</a></li>
+                            <li><a href="catalog.html?category=kitchen">КУХНИ</a></li>
+                            <li><a href="catalog.html?category=corner-kitchen">Кухня угловая</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-col">
+                        <h4>Информация</h4>
+                        <ul>
+                            <li><a href="promotions.html">Акции</a></li>
+                            <li><a href="blog.html">Блог</a></li>
+                            <li><a href="faq.html">Вопрос-ответ</a></li>
+                            <li><a href="contacts.html">Контакты</a></li>
+                            <li><a href="delivery.html">Доставка и оплата</a></li>
+                            <li><a href="warranty.html">Гарантия</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-col">
+                        <h4>Контакты</h4>
+                        <ul>
+                            <li><a href="tel:+79373530060">+7 (937) 353-00-60</a></li>
+                            <li><a href="tel:+73472953790">+7 (347) 295-37-90</a></li>
+                            <li>ул. Пугачёва, 300/1, Уфа</li>
+                            <li>пн-сб 10:00–20:00</li>
+                            <li>вс 10:00–18:00</li>
+                            <li><a href="mailto:mebel-pugacheva@mail.ru">mebel-pugacheva@mail.ru</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2010-2026 Мебель на Пугачева. Все права защищены.</p>
+                <p>Создано с ❤️ для наших клиентов</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

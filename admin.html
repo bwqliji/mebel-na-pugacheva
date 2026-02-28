@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Админ-панель — Мебель на Пугачева</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="admin-container">
+        <!-- Сайдбар -->
+        <div class="admin-sidebar">
+            <div class="admin-logo">
+                <a href="index.html">Мебель <span>на Пугачева</span></a>
+            </div>
+            <ul class="admin-nav">
+                <li class="admin-nav-item active">
+                    <a href="admin.html">
+                        <span>📊</span> Дашборд
+                    </a>
+                </li>
+                <li class="admin-nav-item">
+                    <a href="admin-orders.html">
+                        <span>📦</span> Заказы
+                    </a>
+                </li>
+                <li class="admin-nav-item">
+                    <a href="admin-products.html">
+                        <span>🪑</span> Товары
+                    </a>
+                </li>
+                <li class="admin-nav-item">
+                    <a href="admin-categories.html">
+                        <span>📁</span> Категории
+                    </a>
+                </li>
+                <li class="admin-nav-item">
+                    <a href="admin-users.html">
+                        <span>👥</span> Пользователи
+                    </a>
+                </li>
+                <li class="admin-nav-item">
+                    <a href="admin-reviews.html">
+                        <span>⭐</span> Отзывы
+                    </a>
+                </li>
+                <li class="admin-nav-item">
+                    <a href="admin-promotions.html">
+                        <span>🏷️</span> Акции
+                    </a>
+                </li>
+                <li class="admin-nav-item">
+                    <a href="admin-blog.html">
+                        <span>📝</span> Блог
+                    </a>
+                </li>
+                <li class="admin-nav-item">
+                    <a href="admin-settings.html">
+                        <span>⚙️</span> Настройки
+                    </a>
+                </li>
+                <li class="admin-nav-item">
+                    <a href="index.html">
+                        <span>🚪</span> Выход
+                    </a>
+                </li>
+            </ul>
+        </div>
+        
+        <!-- Основной контент -->
+        <div class="admin-content">
+            <div class="admin-header">
+                <h1 class="admin-title">Дашборд</h1>
+                <div class="admin-user">
+                    <span>Администратор</span>
+                    <div class="admin-user-avatar">А</div>
+                </div>
+            </div>
+            
+            <!-- Статистика -->
+            <div class="admin-stats">
+                <div class="stat-card">
+                    <div class="stat-title">Заказов сегодня</div>
+                    <div class="stat-number">12</div>
+                    <div class="stat-desc">+3 с прошлого дня</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-title">Выручка сегодня</div>
+                    <div class="stat-number">245 900 ₽</div>
+                    <div class="stat-desc">+15%</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-title">Новые клиенты</div>
+                    <div class="stat-number">8</div>
+                    <div class="stat-desc">за сегодня</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-title">Товаров в наличии</div>
+                    <div class="stat-number">2 156</div>
+                    <div class="stat-desc">+24 за месяц</div>
+                </div>
+            </div>
+            
+            <!-- Категории из официального сайта (обновленные) -->
+            <div class="admin-section">
+                <div class="section-header">
+                    <h2>Категории мебели</h2>
+                    <button class="admin-btn">+ Добавить категорию</button>
+                </div>
+                <div class="categories-grid">
+                    <div class="category-card-admin">
+                        <span class="category-name">СТУЛЬЯ</span>
+                        <span class="category-count">87 товаров</span>
+                        <div class="category-actions">
+                            <span class="action-icon">✏️</span>
+                            <span class="action-icon">🗑️</span>
+                        </div>
+                    </div>
+                    <div class="category-card-admin">
+                        <span class="category-name">СТОЛЫ</span>
+                        <span class="category-count">56 товаров</span>
+                        <div class="category-actions">
+                            <span class="action-icon">✏️</span>
+                            <span class="action-icon">🗑️</span>
+                        </div>
+                    </div>
+                    <div class="category-card-admin">
+                        <span class="category-name">СПАЛЬНЫЕ ГАРНИТУРЫ</span>
+                        <span class="category-count">42 товара</span>
+                        <div class="category-actions">
+                            <span class="action-icon">✏️</span>
+                            <span class="action-icon">🗑️</span>
+                        </div>
+                    </div>
+                    <div class="category-card-admin">
+                        <span class="category-name">Журнальные (кофейные) столики</span>
+                        <span class="category-count">24 товара</span>
+                        <div class="category-actions">
+                            <span class="action-icon">✏️</span>
+                            <span class="action-icon">🗑️</span>
+                        </div>
+                    </div>
+                    <div class="category-card-admin">
+                        <span class="category-name">ГОСТИНЫЕ</span>
+                        <span class="category-count">78 товаров</span>
+                        <div class="category-actions">
+                            <span class="action-icon">✏️</span>
+                            <span class="action-icon">🗑️</span>
+                        </div>
+                    </div>
+                    <div class="category-card-admin">
+                        <span class="category-name">БАНКЕТКИ</span>
+                        <span class="category-count">15 товаров</span>
+                        <div class="category-actions">
+                            <span class="action-icon">✏️</span>
+                            <span class="action-icon">🗑️</span>
+                        </div>
+                    </div>
+                    <div class="category-card-admin">
+                        <span class="category-name">Банкетки (пуфы)</span>
+                        <span class="category-count">23 товара</span>
+                        <div class="category-actions">
+                            <span class="action-icon">✏️</span>
+                            <span class="action-icon">🗑️</span>
+                        </div>
+                    </div>
+                    <div class="category-card-admin">
+                        <span class="category-name">КУХНИ</span>
+                        <span class="category-count">67 товаров</span>
+                        <div class="category-actions">
+                            <span class="action-icon">✏️</span>
+                            <span class="action-icon">🗑️</span>
+                        </div>
+                    </div>
+                    <div class="category-card-admin">
+                        <span class="category-name">Кухня угловая</span>
+                        <span class="category-count">34 товара</span>
+                        <div class="category-actions">
+                            <span class="action-icon">✏️</span>
+                            <span class="action-icon">🗑️</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Последние заказы -->
+            <div class="admin-section">
+                <div class="section-header">
+                    <h2>Последние заказы</h2>
+                    <button class="admin-btn admin-btn-outline">Все заказы</button>
+                </div>
+                <table class="admin-table">
+                    <thead>
+                        <tr>
+                            <th>№ заказа</th>
+                            <th>Клиент</th>
+                            <th>Сумма</th>
+                            <th>Статус</th>
+                            <th>Дата</th>
+                            <th>Действия</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>#1258</td>
+                            <td>Иванов И.И.</td>
+                            <td>45 900 ₽</td>
+                            <td><span class="status-badge status-active">Оплачен</span></td>
+                            <td>28.02.2026</td>
+                            <td class="action-icons">
+                                <span class="action-icon">👁️</span>
+                                <span class="action-icon">✏️</span>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>#1257</td>
+                            <td>Петрова А.С.</td>
+                            <td>78 900 ₽</td>
+                            <td><span class="status-badge status-pending">В обработке</span></td>
+                            <td>28.02.2026</td>
+                            <td class="action-icons">
+                                <span class="action-icon">👁️</span>
+                                <span class="action-icon">✏️</span>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>#1256</td>
+                            <td>Сидоров М.В.</td>
+                            <td>124 900 ₽</td>
+                            <td><span class="status-badge status-active">Доставлен</span></td>
+                            <td>27.02.2026</td>
+                            <td class="action-icons">
+                                <span class="action-icon">👁️</span>
+                                <span class="action-icon">✏️</span>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>#1255</td>
+                            <td>Козлова Е.Н.</td>
+                            <td>29 900 ₽</td>
+                            <td><span class="status-badge status-inactive">Отменен</span></td>
+                            <td>27.02.2026</td>
+                            <td class="action-icons">
+                                <span class="action-icon">👁️</span>
+                                <span class="action-icon">✏️</span>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            
+            <!-- Популярные товары -->
+            <div class="admin-section">
+                <div class="section-header">
+                    <h2>Популярные товары</h2>
+                    <button class="admin-btn admin-btn-outline">Все товары</button>
+                </div>
+                <table class="admin-table">
+                    <thead>
+                        <tr>
+                            <th>Товар</th>
+                            <th>Категория</th>
+                            <th>Цена</th>
+                            <th>Продаж</th>
+                            <th>Рейтинг</th>
+                            <th>Действия</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Стул "Венский"</td>
+                            <td>СТУЛЬЯ</td>
+                            <td>3 900 ₽</td>
+                            <td>45</td>
+                            <td>★★★★★</td>
+                            <td class="action-icons">
+                                <span class="action-icon">✏️</span>
+                                <span class="action-icon">👁️</span>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>Стол обеденный "Классика"</td>
+                            <td>СТОЛЫ</td>
+                            <td>15 900 ₽</td>
+                            <td>38</td>
+                            <td>★★★★☆</td>
+                            <td class="action-icons">
+                                <span class="action-icon">✏️</span>
+                                <span class="action-icon">👁️</span>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>Спальный гарнитур "Ноктюрн"</td>
+                            <td>СПАЛЬНЫЕ ГАРНИТУРЫ</td>
+                            <td>78 900 ₽</td>
+                            <td>27</td>
+                            <td>★★★★★</td>
+                            <td class="action-icons">
+                                <span class="action-icon">✏️</span>
+                                <span class="action-icon">👁️</span>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>Журнальный столик "Модерн"</td>
+                            <td>Журнальные (кофейные) столики</td>
+                            <td>8 900 ₽</td>
+                            <td>22</td>
+                            <td>★★★★☆</td>
+                            <td class="action-icons">
+                                <span class="action-icon">✏️</span>
+                                <span class="action-icon">👁️</span>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>Кухня угловая "Венеция"</td>
+                            <td>Кухня угловая</td>
+                            <td>145 000 ₽</td>
+                            <td>19</td>
+                            <td>★★★★★</td>
+                            <td class="action-icons">
+                                <span class="action-icon">✏️</span>
+                                <span class="action-icon">👁️</span>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

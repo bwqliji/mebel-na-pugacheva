@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Диван Комфорт — Мебель на Пугачева</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Хедер -->
+    <header class="header">
+        <div class="header-bg"></div>
+        <div class="container header-container">
+            <a href="index.html" class="logo">Мебель<span>на Пугачева</span></a>
+            
+            <div class="search-wrapper">
+                <input type="text" class="search-input" id="searchInput" placeholder="Поиск мебели...">
+                <button class="search-btn" id="searchBtn">🔍</button>
+            </div>
+            
+            <nav class="nav">
+                <ul class="nav-list">
+                    <li><a href="index.html" class="nav-link">Главная</a></li>
+                    <li><a href="catalog.html" class="nav-link">Каталог</a></li>
+                    <li><a href="promotions.html" class="nav-link">Акции</a></li>
+                    <li><a href="blog.html" class="nav-link">Блог</a></li>
+                    <li><a href="faq.html" class="nav-link">Вопросы</a></li>
+                    <li><a href="contacts.html" class="nav-link">Контакты</a></li>
+                </ul>
+            </nav>
+            <div class="header-actions">
+                <a href="tel:+79373530060" class="phone">+7 (937) 353-00-60</a>
+            </div>
+            <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Меню">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Мобильное меню -->
+    <div class="mobile-menu" id="mobileMenu">
+        <ul class="mobile-nav-list">
+            <li><a href="index.html" class="mobile-nav-link">Главная</a></li>
+            <li><a href="catalog.html" class="mobile-nav-link">Каталог</a></li>
+            <li><a href="promotions.html" class="mobile-nav-link">Акции</a></li>
+            <li><a href="blog.html" class="mobile-nav-link">Блог</a></li>
+            <li><a href="faq.html" class="mobile-nav-link">Вопросы</a></li>
+            <li><a href="contacts.html" class="mobile-nav-link">Контакты</a></li>
+        </ul>
+        <div class="mobile-phone">
+            <a href="tel:+79373530060">+7 (937) 353-00-60</a>
+        </div>
+    </div>
+
+    <main>
+        <div class="container">
+            <!-- Хлебные крошки -->
+            <div style="margin: 20px 0 30px; font-size: 14px; color: #8a8a8a;">
+                <a href="index.html" style="color: #8a8a8a; text-decoration: none;">Главная</a> / 
+                <a href="catalog.html" style="color: #8a8a8a; text-decoration: none;">Каталог</a> / 
+                <a href="catalog.html?category=sofa" style="color: #8a8a8a; text-decoration: none;">Диваны</a> / 
+                <span style="color: var(--accent);">Диван "Комфорт"</span>
+            </div>
+
+            <div class="product-card">
+                <div class="product-gallery">
+                    <div class="product-main-image">
+                        <img src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" alt="Диван" id="productMainImage">
+                    </div>
+                    <div class="product-thumbnails">
+                        <img src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&q=80" alt="thumb" class="thumbnail active" data-image="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80">
+                        <img src="https://images.unsplash.com/photo-1493663284031-b7e3aefcae8e?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&q=80" alt="thumb" class="thumbnail" data-image="https://images.unsplash.com/photo-1493663284031-b7e3aefcae8e?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80">
+                        <img src="https://images.unsplash.com/photo-1540578605464-45d9a0847d81?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&q=80" alt="thumb" class="thumbnail" data-image="https://images.unsplash.com/photo-1540578605464-45d9a0847d81?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80">
+                    </div>
+                </div>
+                <div class="product-info">
+                    <h1 class="product-title">Диван "Комфорт"</h1>
+                    <div class="product-rating">★★★★★ (12 отзывов)</div>
+                    <div class="product-price">45 900 ₽</div>
+                    <div class="product-availability">В наличии</div>
+                    
+                    <!-- Характеристики товара -->
+                    <div class="product-description">
+                        <p>Удобный диван для гостиной. Обивка — велюр, наполнитель — пенополиуретан высокой плотности. Каркас из массива берёзы.</p>
+                        <ul>
+                            <li>Ширина: 220 см</li>
+                            <li>Глубина: 95 см</li>
+                            <li>Высота: 85 см</li>
+                            <li>Высота сидения: 45 см</li>
+                            <li>Спальное место: 200×140 см</li>
+                            <li>Механизм трансформации: еврокнижка</li>
+                            <li>Наполнитель: ППУ (35 кг/м³)</li>
+                            <li>Материал каркаса: массив берёзы + фанера</li>
+                            <li>Съемные чехлы: нет</li>
+                            <li>Гарантия: 18 месяцев</li>
+                        </ul>
+                    </div>
+
+                    <!-- Дополнительная информация -->
+                    <div style="margin-bottom: 30px;">
+                        <p style="color: var(--accent); font-weight: 600; margin-bottom: 10px;">Доступные цвета:</p>
+                        <div style="display: flex; gap: 10px;">
+                            <div style="width: 30px; height: 30px; border-radius: 50%; background: #F5F5DC; border: 2px solid #e0e0e0; cursor: pointer;" title="Бежевый"></div>
+                            <div style="width: 30px; height: 30px; border-radius: 50%; background: #8B4513; border: 2px solid #e0e0e0; cursor: pointer;" title="Коричневый"></div>
+                            <div style="width: 30px; height: 30px; border-radius: 50%; background: #2E8B57; border: 2px solid #e0e0e0; cursor: pointer;" title="Зеленый"></div>
+                            <div style="width: 30px; height: 30px; border-radius: 50%; background: #4682B4; border: 2px solid #e0e0e0; cursor: pointer;" title="Синий"></div>
+                        </div>
+                    </div>
+
+                    <div class="product-actions">
+                        <button class="btn btn-primary" id="addToCart">Добавить в корзину</button>
+                        <button class="btn btn-outline" id="buyNow">Купить сейчас</button>
+                    </div>
+
+                    <!-- Доставка и оплата -->
+                    <div style="margin-top: 30px; padding: 20px; background: #f9f9f9; border-radius: 20px;">
+                        <div style="display: flex; gap: 20px; align-items: center; margin-bottom: 10px;">
+                            <span style="font-size: 20px;">🚚</span>
+                            <span style="font-size: 14px;">Доставка по Уфе — от 500 ₽, бесплатно при заказе от 50 000 ₽</span>
+                        </div>
+                        <div style="display: flex; gap: 20px; align-items: center;">
+                            <span style="font-size: 20px;">💳</span>
+                            <span style="font-size: 14px;">Оплата: наличные, карта, безналичный расчет</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Вкладки с информацией (новый блок) -->
+            <div style="margin-top: 60px;">
+                <div style="display: flex; gap: 20px; border-bottom: 2px solid var(--border-light); margin-bottom: 30px;">
+                    <button class="btn btn-outline" style="border-radius: 20px 20px 0 0; border-bottom: none;" onclick="showTab('description')">Описание</button>
+                    <button class="btn btn-outline" style="border-radius: 20px 20px 0 0; border-bottom: none;" onclick="showTab('reviews')">Отзывы (12)</button>
+                    <button class="btn btn-outline" style="border-radius: 20px 20px 0 0; border-bottom: none;" onclick="showTab('delivery')">Доставка и оплата</button>
+                </div>
+                
+                <div id="description" class="tab-content" style="display: block;">
+                    <p style="font-size: 18px; line-height: 1.8; color: var(--text-muted);">Диван "Комфорт" — идеальное решение для вашей гостиной. Модель отличается эргономичной формой, высоким удобством и стильным дизайном. Каркас из массива берёзы обеспечивает надёжность и долговечность, а наполнитель из пенополиуретана высокой плотности гарантирует комфортный отдых и правильную поддержку спины. Обивка из износостойкого велюра приятна на ощупь и легко чистится. Механизм трансформации "еврокнижка" позволяет быстро и легко превратить диван в просторное спальное место.</p>
+                </div>
+                
+                <div id="reviews" class="tab-content" style="display: none;">
+                    <p style="color: var(--text-muted);">Здесь будут отзывы покупателей. Пока их нет, но вы можете быть первым!</p>
+                </div>
+                
+                <div id="delivery" class="tab-content" style="display: none;">
+                    <p style="color: var(--text-muted);">Доставка по Уфе осуществляется на следующий день после заказа. Стоимость доставки — 500 ₽, бесплатно при заказе от 50 000 ₽. Доставка по Башкирии — от 1000 ₽, сроки от 2 до 5 дней. Оплата наличными курьеру или картой на сайте.</p>
+                </div>
+            </div>
+
+            <!-- Похожие товары -->
+            <div class="similar-products">
+                <h2 class="similar-title">Похожие товары</h2>
+                <div class="similar-grid">
+                    <div class="similar-item">
+                        <img src="https://images.unsplash.com/photo-1540578605464-45d9a0847d81?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Диван">
+                        <h3>Диван "Элегант"</h3>
+                        <span class="similar-price">52 900 ₽</span>
+                        <a href="product.html?id=8" class="btn btn-primary" style="margin-top: 15px; padding: 8px 20px;">Подробнее</a>
+                    </div>
+                    <div class="similar-item">
+                        <img src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Диван">
+                        <h3>Диван "Престиж"</h3>
+                        <span class="similar-price">67 500 ₽</span>
+                        <a href="product.html?id=1" class="btn btn-primary" style="margin-top: 15px; padding: 8px 20px;">Подробнее</a>
+                    </div>
+                    <div class="similar-item">
+                        <img src="https://images.unsplash.com/photo-1493663284031-b7e3aefcae8e?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Диван">
+                        <h3>Диван "Уют"</h3>
+                        <span class="similar-price">39 900 ₽</span>
+                        <a href="product.html?id=11" class="btn btn-primary" style="margin-top: 15px; padding: 8px 20px;">Подробнее</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script>
+        function showTab(tabName) {
+            document.querySelectorAll('.tab-content').forEach(tab => tab.style.display = 'none');
+            document.getElementById(tabName).style.display = 'block';
+        }
+    </script>
+
+    <!-- Футер -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-main">
+                <div class="footer-brand">
+                    <div class="footer-logo">Мебель<span>на Пугачева</span></div>
+                    <p>Мебель в Уфе с 2010 года</p>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-col">
+                        <h4>Каталог</h4>
+                        <ul>
+                            <li><a href="catalog.html?category=bedroom">Спальни</a></li>
+                            <li><a href="catalog.html?category=living">Гостиные</a></li>
+                            <li><a href="catalog.html?category=hallway">Прихожие</a></li>
+                            <li><a href="catalog.html?category=kitchen">Кухни</a></li>
+                            <li><a href="catalog.html?category=sofa">Мягкая мебель</a></li>
+                            <li><a href="catalog.html?category=office">Офисная мебель</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-col">
+                        <h4>Информация</h4>
+                        <ul>
+                            <li><a href="promotions.html">Акции</a></li>
+                            <li><a href="blog.html">Блог</a></li>
+                            <li><a href="faq.html">Вопрос-ответ</a></li>
+                            <li><a href="contacts.html">Контакты</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-col">
+                        <h4>Контакты</h4>
+                        <ul>
+                            <li><a href="tel:+79373530060">+7 (937) 353-00-60</a></li>
+                            <li>ул. Пугачёва, 300/1, Уфа</li>
+                            <li>пн-сб 10:00–20:00, вс 10:00–18:00</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2025 Мебель на Пугачева</p>
+                <p>Создано с ❤️ для наших клиентов</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

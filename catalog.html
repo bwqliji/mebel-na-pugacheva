@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Каталог мебели — Мебель на Пугачева</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Хедер -->
+    <header class="header">
+        <div class="header-bg"></div>
+        <div class="container header-container">
+            <a href="index.html" class="logo">Мебель<span>на Пугачева</span></a>
+            
+            <div class="search-wrapper">
+                <input type="text" class="search-input" id="searchInput" placeholder="Поиск мебели...">
+                <button class="search-btn" id="searchBtn">🔍</button>
+            </div>
+            
+            <nav class="nav">
+                <ul class="nav-list">
+                    <li><a href="index.html" class="nav-link">Главная</a></li>
+                    <li><a href="catalog.html" class="nav-link">Каталог</a></li>
+                    <li><a href="promotions.html" class="nav-link">Акции</a></li>
+                    <li><a href="blog.html" class="nav-link">Блог</a></li>
+                    <li><a href="faq.html" class="nav-link">Вопросы</a></li>
+                    <li><a href="contacts.html" class="nav-link">Контакты</a></li>
+                </ul>
+            </nav>
+            <div class="header-actions">
+                <a href="tel:+79373530060" class="phone">+7 (937) 353-00-60</a>
+            </div>
+            <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Меню">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Мобильное меню -->
+    <div class="mobile-menu" id="mobileMenu">
+        <ul class="mobile-nav-list">
+            <li><a href="index.html" class="mobile-nav-link">Главная</a></li>
+            <li><a href="catalog.html" class="mobile-nav-link">Каталог</a></li>
+            <li><a href="promotions.html" class="mobile-nav-link">Акции</a></li>
+            <li><a href="blog.html" class="mobile-nav-link">Блог</a></li>
+            <li><a href="faq.html" class="mobile-nav-link">Вопросы</a></li>
+            <li><a href="contacts.html" class="mobile-nav-link">Контакты</a></li>
+        </ul>
+        <div class="mobile-phone">
+            <a href="tel:+79373530060">+7 (937) 353-00-60</a>
+        </div>
+    </div>
+
+    <main>
+        <div class="container">
+            <div class="catalog-header">
+                <h1 class="catalog-title">Каталог мебели</h1>
+                <p class="catalog-subtitle">В наличии более 2000 моделей. Найдите мебель своей мечты!</p>
+            </div>
+
+            <!-- Хлебные крошки -->
+            <div style="margin-bottom: 30px; font-size: 14px; color: #8a8a8a;">
+                <a href="index.html" style="color: #8a8a8a; text-decoration: none;">Главная</a> / 
+                <span style="color: var(--accent);">Каталог</span>
+            </div>
+
+            <!-- Фильтры каталога с правильными категориями -->
+            <div class="catalog-filters">
+                <div class="filter-group">
+                    <label for="categoryFilter">Категория:</label>
+                    <select id="categoryFilter" class="filter-select">
+                        <option value="all">Все категории</option>
+                        <option value="chairs">СТУЛЬЯ</option>
+                        <option value="tables">СТОЛЫ</option>
+                        <option value="bedroom">СПАЛЬНЫЕ ГАРНИТУРЫ</option>
+                        <option value="coffee-tables">Журнальные (кофейные) столики</option>
+                        <option value="livingroom">ГОСТИНЫЕ</option>
+                        <option value="banquettes">БАНКЕТКИ</option>
+                        <option value="poufs">Банкетки (пуфы)</option>
+                        <option value="kitchen">КУХНИ</option>
+                        <option value="corner-kitchen">Кухня угловая</option>
+                    </select>
+                </div>
+                <div class="filter-group">
+                    <label for="priceFilter">Цена:</label>
+                    <select id="priceFilter" class="filter-select">
+                        <option value="all">Любая</option>
+                        <option value="0-10000">до 10 000 ₽</option>
+                        <option value="10000-30000">10 000 - 30 000 ₽</option>
+                        <option value="30000-60000">30 000 - 60 000 ₽</option>
+                        <option value="60000-100000">60 000 - 100 000 ₽</option>
+                        <option value="100000+">более 100 000 ₽</option>
+                    </select>
+                </div>
+                <div class="filter-group">
+                    <label for="sortFilter">Сортировка:</label>
+                    <select id="sortFilter" class="filter-select">
+                        <option value="default">По умолчанию</option>
+                        <option value="price-asc">Цена (по возрастанию)</option>
+                        <option value="price-desc">Цена (по убыванию)</option>
+                        <option value="name-asc">По названию</option>
+                    </select>
+                </div>
+                <button class="btn btn-primary" id="applyFilters">Применить</button>
+            </div>
+
+            <!-- Сетка товаров -->
+            <div class="products-grid" id="productsGrid">
+                <!-- Товары загружаются через JS -->
+            </div>
+
+            <!-- Пагинация с отступом перед футером -->
+            <div class="pagination" style="margin-bottom: 60px;">
+                <button class="pagination-btn active">1</button>
+                <button class="pagination-btn">2</button>
+                <button class="pagination-btn">3</button>
+                <button class="pagination-btn">4</button>
+                <button class="pagination-btn">5</button>
+            </div>
+        </div>
+    </main>
+
+    <!-- Футер с 2026 годом и правильными категориями -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-main">
+                <div class="footer-brand">
+                    <div class="footer-logo">Мебель<span>на Пугачева</span></div>
+                    <p>Мебель в Уфе с 2010 года</p>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-col">
+                        <h4>Каталог</h4>
+                        <ul>
+                            <li><a href="catalog.html?category=chairs">Стулья</a></li>
+                            <li><a href="catalog.html?category=tables">Столы</a></li>
+                            <li><a href="catalog.html?category=bedroom">Спальные гарнитуры</a></li>
+                            <li><a href="catalog.html?category=coffee-tables">Журнальные (кофейные) столики</a></li>
+                            <li><a href="catalog.html?category=livingroom">Гостиные</a></li>
+                            <li><a href="catalog.html?category=banquettes">Банкетки</a></li>
+                            <li><a href="catalog.html?category=poufs">Банкетки (пуфы)</a></li>
+                            <li><a href="catalog.html?category=kitchen">Кухни</a></li>
+                            <li><a href="catalog.html?category=corner-kitchen">Кухня угловая</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-col">
+                        <h4>Информация</h4>
+                        <ul>
+                            <li><a href="promotions.html">Акции</a></li>
+                            <li><a href="blog.html">Блог</a></li>
+                            <li><a href="faq.html">Вопрос-ответ</a></li>
+                            <li><a href="contacts.html">Контакты</a></li>
+                            <li><a href="delivery.html">Доставка и оплата</a></li>
+                            <li><a href="warranty.html">Гарантия</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-col">
+                        <h4>Контакты</h4>
+                        <ul>
+                            <li><a href="tel:+79373530060">+7 (937) 353-00-60</a></li>
+                            <li><a href="tel:+73472953790">+7 (347) 295-37-90</a></li>
+                            <li>ул. Пугачёва, 300/1, Уфа</li>
+                            <li>пн-сб 10:00–20:00</li>
+                            <li>вс 10:00–18:00</li>
+                            <li><a href="mailto:mebel-pugacheva@mail.ru">mebel-pugacheva@mail.ru</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2010-2026 Мебель на Пугачева. Все права защищены.</p>
+                <p>Создано с ❤️ для наших клиентов</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

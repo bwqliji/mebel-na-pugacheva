@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Блог и идеи — Мебель на Пугачева</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Хедер -->
+    <header class="header">
+        <div class="header-bg"></div>
+        <div class="container header-container">
+            <a href="index.html" class="logo">Мебель<span>на Пугачева</span></a>
+            
+            <div class="search-wrapper">
+                <input type="text" class="search-input" id="searchInput" placeholder="Поиск мебели...">
+                <button class="search-btn" id="searchBtn">🔍</button>
+            </div>
+            
+            <nav class="nav">
+                <ul class="nav-list">
+                    <li><a href="index.html" class="nav-link">Главная</a></li>
+                    <li><a href="catalog.html" class="nav-link">Каталог</a></li>
+                    <li><a href="promotions.html" class="nav-link">Акции</a></li>
+                    <li><a href="blog.html" class="nav-link">Блог</a></li>
+                    <li><a href="faq.html" class="nav-link">Вопросы</a></li>
+                    <li><a href="contacts.html" class="nav-link">Контакты</a></li>
+                </ul>
+            </nav>
+            <div class="header-actions">
+                <a href="tel:+79373530060" class="phone">+7 (937) 353-00-60</a>
+            </div>
+            <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Меню">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Мобильное меню -->
+    <div class="mobile-menu" id="mobileMenu">
+        <ul class="mobile-nav-list">
+            <li><a href="index.html" class="mobile-nav-link">Главная</a></li>
+            <li><a href="catalog.html" class="mobile-nav-link">Каталог</a></li>
+            <li><a href="promotions.html" class="mobile-nav-link">Акции</a></li>
+            <li><a href="blog.html" class="mobile-nav-link">Блог</a></li>
+            <li><a href="faq.html" class="mobile-nav-link">Вопросы</a></li>
+            <li><a href="contacts.html" class="mobile-nav-link">Контакты</a></li>
+        </ul>
+        <div class="mobile-phone">
+            <a href="tel:+79373530060">+7 (937) 353-00-60</a>
+        </div>
+    </div>
+
+    <main>
+        <div class="container">
+            <div class="page-title">Блог и идеи</div>
+            <p class="page-subtitle">Советы по выбору, тренды интерьера и вдохновение для вашего дома</p>
+
+            <!-- Хлебные крошки -->
+            <div style="margin-bottom: 30px; font-size: 14px; color: #8a8a8a;">
+                <a href="index.html" style="color: #8a8a8a; text-decoration: none;">Главная</a> / 
+                <span style="color: var(--accent);">Блог</span>
+            </div>
+
+            <!-- Категории блога -->
+            <div class="blog-categories" style="display: flex; gap: 12px; flex-wrap: wrap; margin-bottom: 40px;">
+                <a href="blog.html" class="btn btn-outline" style="padding: 8px 20px; font-size: 14px;">Все статьи</a>
+                <a href="blog.html?category=sovety" class="btn btn-outline" style="padding: 8px 20px; font-size: 14px;">Советы</a>
+                <a href="blog.html?category=interior" class="btn btn-outline" style="padding: 8px 20px; font-size: 14px;">Интерьер</a>
+                <a href="blog.html?category=trendy" class="btn btn-outline" style="padding: 8px 20px; font-size: 14px;">Тренды</a>
+                <a href="blog.html?category=uhod" class="btn btn-outline" style="padding: 8px 20px; font-size: 14px;">Уход</a>
+            </div>
+
+            <div class="blog-grid">
+                <!-- Главная статья (выделенная) -->
+                <article class="blog-card featured">
+                    <div class="blog-image">
+                        <img src="https://images.unsplash.com/photo-1556228453-efd6c1ff04f6?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" alt="Как выбрать диван" loading="lazy">
+                    </div>
+                    <div class="blog-content">
+                        <span class="blog-category">Советы</span>
+                        <h2 class="blog-title">Как выбрать идеальный стул для кухни</h2>
+                        <p class="blog-excerpt">Рассказываем о типах стульев, материалах, эргономике и на что обратить внимание при выборе. Полное руководство для покупателя.</p>
+                        <div class="blog-meta">
+                            <span>15 марта 2026</span>
+                            <span>5 мин чтения</span>
+                        </div>
+                        <a href="blog-post.html" class="blog-link">Читать статью →</a>
+                    </div>
+                </article>
+
+                <!-- Статья 2 -->
+                <article class="blog-card">
+                    <div class="blog-image">
+                        <img src="https://images.unsplash.com/photo-1567016432779-09406995867c?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Спальня" loading="lazy">
+                    </div>
+                    <div class="blog-content">
+                        <span class="blog-category">Интерьер</span>
+                        <h3 class="blog-title">Тренды в дизайне спальни 2026</h3>
+                        <p class="blog-excerpt">Какие цвета, материалы и формы будут популярны в этом году. Натуральные оттенки, экологичность и умные решения.</p>
+                        <div class="blog-meta">
+                            <span>10 марта 2026</span>
+                            <span>4 мин чтения</span>
+                        </div>
+                        <a href="blog-post.html" class="blog-link">Читать →</a>
+                    </div>
+                </article>
+
+                <!-- Статья 3 -->
+                <article class="blog-card">
+                    <div class="blog-image">
+                        <img src="https://images.unsplash.com/photo-1556909190-eccf4a8bf97b?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Кухня" loading="lazy">
+                    </div>
+                    <div class="blog-content">
+                        <span class="blog-category">Планировка</span>
+                        <h3 class="blog-title">Как выбрать кухню: 5 важных правил</h3>
+                        <p class="blog-excerpt">Эргономика, расположение зон и выбор материалов для идеальной кухни. Правило рабочего треугольника и секреты хранения.</p>
+                        <div class="blog-meta">
+                            <span>5 марта 2026</span>
+                            <span>6 мин чтения</span>
+                        </div>
+                        <a href="blog-post.html" class="blog-link">Читать →</a>
+                    </div>
+                </article>
+
+                <!-- Статья 4 -->
+                <article class="blog-card">
+                    <div class="blog-image">
+                        <img src="https://images.unsplash.com/photo-1538688525192-98b7e5a4d7a6?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Стол" loading="lazy">
+                    </div>
+                    <div class="blog-content">
+                        <span class="blog-category">Выбор</span>
+                        <h3 class="blog-title">Как выбрать обеденный стол</h3>
+                        <p class="blog-excerpt">Размеры, материалы, формы - все, что нужно знать перед покупкой стола для столовой или кухни.</p>
+                        <div class="blog-meta">
+                            <span>28 февраля 2026</span>
+                            <span>5 мин чтения</span>
+                        </div>
+                        <a href="blog-post.html" class="blog-link">Читать →</a>
+                    </div>
+                </article>
+
+                <!-- Статья 5 -->
+                <article class="blog-card">
+                    <div class="blog-image">
+                        <img src="https://images.unsplash.com/photo-1556911220-e15b29be8c8f?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Прихожая" loading="lazy">
+                    </div>
+                    <div class="blog-content">
+                        <span class="blog-category">Идеи</span>
+                        <h3 class="blog-title">7 идей для маленькой прихожей</h3>
+                        <p class="blog-excerpt">Как организовать хранение и визуально расширить пространство. Многофункциональная мебель и светлые тона.</p>
+                        <div class="blog-meta">
+                            <span>20 февраля 2026</span>
+                            <span>4 мин чтения</span>
+                        </div>
+                        <a href="blog-post.html" class="blog-link">Читать →</a>
+                    </div>
+                </article>
+
+                <!-- Статья 6 -->
+                <article class="blog-card">
+                    <div class="blog-image">
+                        <img src="https://images.unsplash.com/photo-1505843490701-5c1cf44ca678?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Стулья" loading="lazy">
+                    </div>
+                    <div class="blog-content">
+                        <span class="blog-category">Уход</span>
+                        <h3 class="blog-title">Как ухаживать за стульями</h3>
+                        <p class="blog-excerpt">Советы по чистке и продлению срока службы стульев из разных материалов. Удаление пятен и правильный уход.</p>
+                        <div class="blog-meta">
+                            <span>15 февраля 2026</span>
+                            <span>4 мин чтения</span>
+                        </div>
+                        <a href="blog-post.html" class="blog-link">Читать →</a>
+                    </div>
+                </article>
+            </div>
+
+            <!-- Пагинация -->
+            <div class="pagination" style="margin-bottom: 60px;">
+                <button class="pagination-btn active">1</button>
+                <button class="pagination-btn">2</button>
+                <button class="pagination-btn">3</button>
+            </div>
+
+            <!-- Подписка на новости -->
+            <div style="margin-top: 60px; background: linear-gradient(135deg, #f0ebe6 0%, #faf9f7 100%); border-radius: 40px; padding: 60px; text-align: center;">
+                <h3 style="font-size: 32px; font-weight: 300; margin-bottom: 20px;">Подпишитесь на новости</h3>
+                <p style="font-size: 18px; color: var(--text-muted); margin-bottom: 30px;">Будьте в курсе новых статей, акций и трендов</p>
+                <form id="subscribeForm" style="display: flex; gap: 16px; max-width: 500px; margin: 0 auto;">
+                    <input type="email" placeholder="Ваш email" class="callback-input" required style="flex: 1;">
+                    <button type="submit" class="btn btn-primary">Подписаться</button>
+                </form>
+            </div>
+        </div>
+    </main>
+
+    <!-- Футер с 2026 годом и правильными категориями -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-main">
+                <div class="footer-brand">
+                    <div class="footer-logo">Мебель<span>на Пугачева</span></div>
+                    <p>Мебель в Уфе с 2010 года</p>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-col">
+                        <h4>Каталог</h4>
+                        <ul>
+                            <li><a href="catalog.html?category=chairs">Стулья</a></li>
+                            <li><a href="catalog.html?category=tables">Столы</a></li>
+                            <li><a href="catalog.html?category=bedroom">Спальные гарнитуры</a></li>
+                            <li><a href="catalog.html?category=coffee-tables">Журнальные (кофейные) столики</a></li>
+                            <li><a href="catalog.html?category=livingroom">Гостинные</a></li>
+                            <li><a href="catalog.html?category=banquettes">Банкетки></li>
+                            <li><a href="catalog.html?category=poufs">Банкетки (пуфы)</a></li>
+                            <li><a href="catalog.html?category=kitchen">Кухни</a></li>
+                            <li><a href="catalog.html?category=corner-kitchen">Кухня угловая</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-col">
+                        <h4>Информация</h4>
+                        <ul>
+                            <li><a href="promotions.html">Акции</a></li>
+                            <li><a href="blog.html">Блог</a></li>
+                            <li><a href="faq.html">Вопрос-ответ</a></li>
+                            <li><a href="contacts.html">Контакты</a></li>
+                            <li><a href="delivery.html">Доставка и оплата</a></li>
+                            <li><a href="warranty.html">Гарантия</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-col">
+                        <h4>Контакты</h4>
+                        <ul>
+                            <li><a href="tel:+79373530060">+7 (937) 353-00-60</a></li>
+                            <li><a href="tel:+73472953790">+7 (347) 295-37-90</a></li>
+                            <li>ул. Пугачёва, 300/1, Уфа</li>
+                            <li>пн-сб 10:00–20:00</li>
+                            <li>вс 10:00–18:00</li>
+                            <li><a href="mailto:mebel-pugacheva@mail.ru">mebel-pugacheva@mail.ru</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2010-2026 Мебель на Пугачева. Все права защищены.</p>
+                <p>Создано с ❤️ для наших клиентов</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Мебель на Пугачева — мебель в Уфе</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Хедер -->
+    <header class="header">
+        <div class="header-bg"></div>
+        <div class="container header-container">
+            <a href="index.html" class="logo">Мебель<span>на Пугачева</span></a>
+            
+            <!-- Поиск -->
+            <div class="search-wrapper">
+                <input type="text" class="search-input" id="searchInput" placeholder="Поиск мебели...">
+                <button class="search-btn" id="searchBtn">🔍</button>
+            </div>
+            
+            <nav class="nav">
+                <ul class="nav-list">
+                    <li><a href="index.html" class="nav-link">Главная</a></li>
+                    <li><a href="catalog.html" class="nav-link">Каталог</a></li>
+                    <li><a href="promotions.html" class="nav-link">Акции</a></li>
+                    <li><a href="blog.html" class="nav-link">Блог</a></li>
+                    <li><a href="faq.html" class="nav-link">Вопросы</a></li>
+                    <li><a href="contacts.html" class="nav-link">Контакты</a></li>
+                </ul>
+            </nav>
+            <div class="header-actions">
+                <a href="tel:+79373530060" class="phone">+7 (937) 353-00-60</a>
+            </div>
+            <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Меню">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Мобильное меню -->
+    <div class="mobile-menu" id="mobileMenu">
+        <ul class="mobile-nav-list">
+            <li><a href="index.html" class="mobile-nav-link">Главная</a></li>
+            <li><a href="catalog.html" class="mobile-nav-link">Каталог</a></li>
+            <li><a href="promotions.html" class="mobile-nav-link">Акции</a></li>
+            <li><a href="blog.html" class="mobile-nav-link">Блог</a></li>
+            <li><a href="faq.html" class="mobile-nav-link">Вопросы</a></li>
+            <li><a href="contacts.html" class="mobile-nav-link">Контакты</a></li>
+        </ul>
+        <div class="mobile-phone">
+            <a href="tel:+79373530060">+7 (937) 353-00-60</a>
+        </div>
+    </div>
+
+    <main>
+        <!-- Герой-секция -->
+        <section class="hero">
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <span class="hero-badge">Уфа, Пугачёва, 300/1</span>
+                    <h1 class="hero-title">
+                        Мебель для дома<br>и офиса <span>в Уфе</span>
+                    </h1>
+                    <p class="hero-description">
+                        Широкий ассортимент: спальни, гостиные, кухни, детские, прихожие, шкафы-купе, мягкая мебель, кабинеты, столы и стулья. Более 2000 товаров в наличии. Работаем с 2010 года.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="catalog.html" class="btn btn-primary">Смотреть каталог</a>
+                        <a href="contacts.html" class="btn btn-outline">Как проехать</a>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <div class="hero-grid">
+                        <div class="grid-item grid-item-1">
+                            <img src="img/современный дизайн.jpg" alt="Современный диван" loading="lazy">
+                        </div>
+                        <div class="grid-item grid-item-2">
+                            <img src="img/спальня.jpeg" alt="Спальня" loading="lazy">
+                        </div>
+                        <div class="grid-item grid-item-3">
+                            <img src="img/кухня.png" alt="Кухня" loading="lazy">
+                        </div>
+                        <div class="grid-item grid-item-4">
+                            <img src="img/стол.jpeg" alt="Стол" loading="lazy">
+                        </div>
+                    </div>
+                    <div class="hero-shape"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Популярные категории (обновлено с официального сайта) -->
+        <section class="categories">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Популярные <span>категории</span></h2>
+                    <p class="section-subtitle">Более 2000 позиций в наличии</p>
+                </div>
+                <div class="category-grid">
+                    <a href="catalog.html?category=bedroom" class="category-card">
+                        <div class="category-image">
+                            <img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" alt="Спальни" loading="lazy">
+                        </div>
+                        <div class="category-content">
+                            <h3>Спальни</h3>
+                            <span class="category-count">156 моделей</span>
+                        </div>
+                    </a>
+                    <a href="catalog.html?category=livingroom" class="category-card">
+                        <div class="category-image">
+                            <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" alt="Гостиные" loading="lazy">
+                        </div>
+                        <div class="category-content">
+                            <h3>Гостиные</h3>
+                            <span class="category-count">248 моделей</span>
+                        </div>
+                    </a>
+                    <a href="catalog.html?category=kitchen" class="category-card">
+                        <div class="category-image">
+                            <img src="img/кухни.jpeg" alt="Кухни" loading="lazy">
+                        </div>
+                        <div class="category-content">
+                            <h3>Кухни</h3>
+                            <span class="category-count">312 моделей</span>
+                        </div>
+                    </a>
+                    <a href="catalog.html?category=hallway" class="category-card">
+                        <div class="category-image">
+                            <img src="img/прихожие.jpg" alt="Прихожие" loading="lazy">
+                        </div>
+                        <div class="category-content">
+                            <h3>Прихожие</h3>
+                            <span class="category-count">98 моделей</span>
+                        </div>
+                    </a>
+                    <a href="catalog.html?category=closet" class="category-card">
+                        <div class="category-image">
+                            <img src="img/шкафы купе.jpg" alt="Шкафы-купе" loading="lazy">
+                        </div>
+                        <div class="category-content">
+                            <h3>Шкафы-купе</h3>
+                            <span class="category-count">124 модели</span>
+                        </div>
+                    </a>
+                    <a href="catalog.html?category=tables" class="category-card">
+                        <div class="category-image">
+                            <img src="img/столы и стулья.jpg" alt="Столы и стулья" loading="lazy">
+                        </div>
+                        <div class="category-content">
+                            <h3>Столы и стулья</h3>
+                            <span class="category-count">187 моделей</span>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Отзывы (реальные с официального сайта) -->
+        <section class="reviews">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Отзывы наших <span>покупателей</span></h2>
+                    <p class="section-subtitle">Реальные люди, реальные фото</p>
+                </div>
+                <div class="reviews-grid">
+                    <div class="review-card">
+                        <div class="review-header">
+                            <span class="review-author">Ramil S.</span>
+                            <span class="review-rating">★★★★★</span>
+                        </div>
+                        <p class="review-text">Отличный магазин, хороший ассортимент. Купил родителям в подарок комплект стола со стульями, хорошее качество и материал. Однозначно рекомендую. Единственное, заезд не очень понятен, нужно метров 200 проехать по Пугачева и будет резкий поворот, так что не пропустите.</p>
+                        <span class="review-date">16 января 2025</span>
+                    </div>
+                    <div class="review-card">
+                        <div class="review-header">
+                            <span class="review-author">Нурия Ш.</span>
+                            <span class="review-rating">★★★★★</span>
+                        </div>
+                        <p class="review-text">Огромный выбор! Купила для бабули там спальный гарнитур и стол обеденный со стульями - до сих пор нарадоваться не можем 😍 а цены дешевле, чем во всех остальных магазинах по городу. Рекомендую!</p>
+                        <span class="review-date">3 декабря 2024</span>
+                    </div>
+                    <div class="review-card">
+                        <div class="review-header">
+                            <span class="review-author">Вика Чеснокова</span>
+                            <span class="review-rating">★★★★★</span>
+                        </div>
+                        <p class="review-text">Приветливый персонал, мебель на отлично 👍 Выбор огромный на любой вкус, ассортимент необычный. Купила себе стол со стульями на кухню, очень довольна!</p>
+                        <span class="review-date">28 января 2025</span>
+                    </div>
+                </div>
+                <div class="reviews-footer">
+                    <a href="#" class="btn btn-outline">Все отзывы</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Наши преимущества -->
+        <section class="advantages" style="padding: 60px 0; background: #fff;">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Почему выбирают <span>нас</span></h2>
+                    <p class="section-subtitle">10 лет опыта и тысячи довольных клиентов</p>
+                </div>
+                <div style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 30px; text-align: center;">
+                    <div style="padding: 30px;">
+                        <div style="font-size: 48px; color: var(--accent); margin-bottom: 20px;">🏭</div>
+                        <h3 style="font-size: 20px; font-weight: 600; margin-bottom: 10px;">Собственное производство</h3>
+                        <p style="color: var(--text-muted);">Контроль качества на всех этапах</p>
+                    </div>
+                    <div style="padding: 30px;">
+                        <div style="font-size: 48px; color: var(--accent); margin-bottom: 20px;">🚚</div>
+                        <h3 style="font-size: 20px; font-weight: 600; margin-bottom: 10px;">Быстрая доставка</h3>
+                        <p style="color: var(--text-muted);">По Уфе на следующий день</p>
+                    </div>
+                    <div style="padding: 30px;">
+                        <div style="font-size: 48px; color: var(--accent); margin-bottom: 20px;">🔧</div>
+                        <h3 style="font-size: 20px; font-weight: 600; margin-bottom: 10px;">Профессиональная сборка</h3>
+                        <p style="color: var(--text-muted);">Опытные мастера с инструментом</p>
+                    </div>
+                    <div style="padding: 30px;">
+                        <div style="font-size: 48px; color: var(--accent); margin-bottom: 20px;">💰</div>
+                        <h3 style="font-size: 20px; font-weight: 600; margin-bottom: 10px;">Лучшие цены</h3>
+                        <p style="color: var(--text-muted);">Дешевле, чем в других магазинах</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Часто задаваемые вопросы (на главной) -->
+        <section class="faq-preview">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Часто задаваемые <span>вопросы</span></h2>
+                    <p class="section-subtitle">Ответы на то, что волнует наших покупателей</p>
+                </div>
+                <div class="faq-grid">
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <span>Как долго ждать доставку?</span>
+                            <span class="faq-icon">+</span>
+                        </div>
+                        <div class="faq-answer">
+                            По Уфе доставляем на следующий день после заказа. В районы Башкирии — от 2 до 5 дней.
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <span>Есть ли сборка?</span>
+                            <span class="faq-icon">+</span>
+                        </div>
+                        <div class="faq-answer">
+                            Да, сборка выполняется в день доставки или на следующий день. Стоимость — от 1500 ₽.
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <span>Можно ли вернуть товар?</span>
+                            <span class="faq-icon">+</span>
+                        </div>
+                        <div class="faq-answer">
+                            Да, в течение 14 дней, если сохранены упаковка и товарный вид.
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            <span>Работаете по выходным?</span>
+                            <span class="faq-icon">+</span>
+                        </div>
+                        <div class="faq-answer">
+                            Да, магазин работает ежедневно с 10:00 до 20:00, в воскресенье до 18:00.
+                        </div>
+                    </div>
+                </div>
+                <div class="faq-footer">
+                    <a href="faq.html" class="btn btn-outline">Все вопросы и ответы</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Адрес и контакты на главной -->
+        <section class="address-block">
+            <div class="container">
+                <div class="address-grid">
+                    <div class="address-info">
+                        <h2>Как нас найти</h2>
+                        <div class="address-details">
+                            <div class="address-item">
+                                <span>Адрес</span>
+                                <strong>Уфа, ул. Пугачёва, 300/1</strong>
+                                <p class="address-note">Вход с торца здания, бесплатная парковка</p>
+                            </div>
+                            <div class="address-item">
+                                <span>Режим работы</span>
+                                <strong>Пн-Сб: 10:00 — 20:00</strong>
+                                <strong>Вс: 10:00 — 18:00</strong>
+                            </div>
+                            <div class="address-item">
+                                <span>Телефон</span>
+                                <a href="tel:+79373530060">+7 (937) 353-00-60</a>
+                            </div>
+                            <div class="address-item">
+                                <span>Email</span>
+                                <a href="mailto:mebel-pugacheva@mail.ru">mebel-pugacheva@mail.ru</a>
+                            </div>
+                        </div>
+                        <div class="address-note-block">
+                            <p><strong>Важно!</strong> Со стороны ул. Пугачёва нужно проехать примерно 200 метров от остановки, будет резкий поворот направо во дворы. Ориентир — вывеска «Мебель».</p>
+                        </div>
+                    </div>
+                    <div class="address-map">
+                        <div class="map-placeholder">
+                            <img src="https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1?ixlib=rb-4.0.3&auto=format&fit=crop&w=1400&q=80" alt="Карта проезда">
+                            <div class="map-overlay">ул. Пугачёва, 300/1</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Форма обратной связи -->
+        <section class="callback">
+            <div class="container">
+                <div class="callback-card">
+                    <div class="callback-content">
+                        <h2 class="callback-title">Остались вопросы?</h2>
+                        <p class="callback-subtitle">Напишите нам, и мы перезвоним в течение 15 минут</p>
+                        <form class="callback-form" id="callbackForm">
+                            <input type="text" placeholder="Ваше имя" class="callback-input" required>
+                            <input type="tel" placeholder="Телефон" class="callback-input" required>
+                            <button type="submit" class="btn btn-primary">Перезвоните мне</button>
+                        </form>
+                        <p class="callback-agree">Нажимая кнопку, вы соглашаетесь с политикой конфиденциальности</p>
+                    </div>
+                    <div class="callback-image">
+                        <img src="https://images.unsplash.com/photo-1524758431030-1b0b4e7a3b0b?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" alt="Консультация" loading="lazy">
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Футер -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-main">
+                <div class="footer-brand">
+                    <div class="footer-logo">Мебель<span>на Пугачева</span></div>
+                    <p>Мебель в Уфе с 2010 года</p>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-col">
+                        <h4>Каталог</h4>
+                        <ul>
+                            <li><a href="catalog.html?category=bedroom">Спальни</a></li>
+                            <li><a href="catalog.html?category=livingroom">Гостиные</a></li>
+                            <li><a href="catalog.html?category=kitchen">Кухни</a></li>
+                            <li><a href="catalog.html?category=children">Детские</a></li>
+                            <li><a href="catalog.html?category=hallway">Прихожие</a></li>
+                            <li><a href="catalog.html?category=closet">Шкафы-купе</a></li>
+                            <li><a href="catalog.html?category=sofa">Мягкая мебель</a></li>
+                            <li><a href="catalog.html?category=office">Кабинеты</a></li>
+                            <li><a href="catalog.html?category=tables">Столы и стулья</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-col">
+                        <h4>Информация</h4>
+                        <ul>
+                            <li><a href="promotions.html">Акции</a></li>
+                            <li><a href="blog.html">Блог</a></li>
+                            <li><a href="faq.html">Вопрос-ответ</a></li>
+                            <li><a href="contacts.html">Контакты</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-col">
+                        <h4>Контакты</h4>
+                        <ul>
+                            <li><a href="tel:+79373530060">+7 (937) 353-00-60</a></li>
+                            <li>ул. Пугачёва, 300/1, Уфа</li>
+                            <li>пн-сб 10:00–20:00, вс 10:00–18:00</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2026 Мебель на Пугачева</p>
+                <p>Создано с ❤️ для наших клиентов</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
